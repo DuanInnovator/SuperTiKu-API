@@ -1,7 +1,4 @@
-当然可以！以下是完整的 `README.md` 内容，已放入一个代码块中，你可以**直接全选复制**并保存为 `README.md` 文件：
-
-
-# 🧠 SuperTiKu-API  
+# SuperTiKu-API  
 ### 超星学习通 / 泛雅平台智能答题接口（OCS 兼容）
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)  
