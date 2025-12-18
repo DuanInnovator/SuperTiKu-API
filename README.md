@@ -10,23 +10,23 @@ SuperTiKu-API
 
 ```json
 [
-{
-"name": "Super题库",
-"url": "https://tk.xxtmooc.com/api/q/v1",
-"method": "POST",
-"type": "GM_xmlhttpRequest",
-"contentType": "json",
-"headers": { "Content-Type": "application/json" },
-"data": {
-"question": "${title}",
-"options": { "handler": "return (env) => env.options?.split('\\n')" },
-"token": "pEnkGq0muO4X9LPY",
-"type": {
-"handler": "return (env) => env.type === 'single' ? 0 : env.type === 'multiple' ? 1 : env.type === 'completion' ? 4 : env.type === 'judgement' ? 3 : undefined"
-}
-},
-"handler": "return (res) => res.code === 200 ? [undefined, res.data] : [res.msg, undefined]"
-}
+  {
+    "name": "Super题库",
+    "url": "https://tk.xxtmooc.com/api/q/v1",
+    "method": "POST",
+    "type": "GM_xmlhttpRequest",
+    "contentType": "json",
+    "headers": { "Content-Type": "application/json" },
+    "data": {
+    "question": "${title}",
+    "options": { "handler": "return (env) => env.options?.split('\\n')" },
+    "token": "pEnkGq0muO4X9LPY",
+    "type": {
+    "handler": "return (env) => env.type === 'single' ? 0 : env.type === 'multiple' ? 1 : env.type === 'completion' ? 4 : env.type === 'judgement' ? 3 : undefined"
+    }
+    },
+    "handler": "return (res) => res.code === 200 ? [undefined, res.data] : [res.msg, undefined]"
+  }
 ]
 ```
 
